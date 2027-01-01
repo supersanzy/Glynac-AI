@@ -2,51 +2,57 @@ dataset_name: customer_care_emails
 
 columns:
   - name: subject
-    data_type: string
+    data_type: str
+    nullable: false
 
   - name: sender
-    data_type: string
+    data_type: str
+    nullable: false
 
   - name: receiver
-    data_type: string
-
+    data_type: str
+    nullable: false
 
   - name: timestamp
-    data_type: datetime
+    data_type: str
+    nullable: false
   
 
   - name: message_body
-    data_type: string
+    data_type: str
+    nullable: false
   
 
   - name: thread_id
-    data_type: string
-
+    data_type: str
+    nullable: false
 
   - name: email_types
-    data_type: string
+    data_type: str
+    nullable: false
   
-
   - name: email_status
-    data_type: string
+    data_type: str
+    nullable: false
  
-
   - name: email_criticality
-    data_type: string
- 
+    data_type: str
+    nullable: false
 
   - name: product_types
-    data_type: string
+    data_type: str
+    nullable: false
   
-
   - name: agent_effectivity
-    data_type: string
+    data_type: str
+    nullable: false
 
   - name: agent_efficiency
-    data_type: string
-
+    data_type: str
+    nullable: false
 
   - name: customer_satisfaction
-    data_type: float
+    data_type: float64
+    nullable: false
 
    
