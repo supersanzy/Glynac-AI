@@ -1,0 +1,52 @@
+dataset_name: customer_care_emails
+
+columns:
+  - name: subject
+    data_type: string
+
+  - name: sender
+    data_type: string
+
+  - name: receiver
+    data_type: string
+
+
+  - name: timestamp
+    data_type: datetime
+  
+
+  - name: message_body
+    data_type: string
+  
+
+  - name: thread_id
+    data_type: string
+
+
+  - name: email_types
+    data_type: string
+  
+
+  - name: email_status
+    data_type: string
+ 
+
+  - name: email_criticality
+    data_type: string
+ 
+
+  - name: product_types
+    data_type: string
+  
+
+  - name: agent_effectivity
+    data_type: string
+
+  - name: agent_efficiency
+    data_type: string
+
+
+  - name: customer_satisfaction
+    data_type: float
+
+   
