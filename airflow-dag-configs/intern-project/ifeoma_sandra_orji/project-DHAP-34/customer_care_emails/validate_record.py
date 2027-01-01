@@ -14,10 +14,12 @@ def validate_df(df, config):
         expected_type = rule["data_type"]
         nullable = rule["nullable"]
 
+        """Checks if the column exists in the DataFrame"""
         if column not in df.columns:
             errors.append(f"Missing columns: {column}")
             continue
 
+        """Checks if the column's datatype matches the expected datatype"""
         actual_type = str(df[column].dtype)
         if actual_type != expected_type:
             errors.append(f"{column}: expected {expected_type}")
@@ -25,6 +27,7 @@ def validate_df(df, config):
         if nullable and df[column].isna().any():
             errors.append(f"{column}: contains null values")
 
+    """Checks for unexpected columns in the DataFrame"""
     expected_cols = [rule["name"] for rule in config["columns"]]
     for col in df.columns:
         if col not in expected_cols:
